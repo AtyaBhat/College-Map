@@ -1,0 +1,77 @@
+{
+  "alka": {
+    "indoorName": "dr alka jindal",
+    "entrance": [30.76738, 76.78584]
+  },
+  "l19": {
+    "indoorName": "l19",
+    "entrance": [30.76738, 76.78584]
+  },
+  "sandeep": {
+    "indoorName": "dr sandeep kaur",
+    "entrance": [30.76738, 76.78584]
+  },
+  "cl13": {
+    "indoorName": "cl13",
+    "entrance": [30.76738, 76.78584]
+  },
+  "cl14": {
+    "indoorName": "cl14",
+    "entrance": [30.76738, 76.78584]
+  },
+  "cse office": {
+    "indoorName": "cse office",
+    "entrance": [30.76738, 76.78584]
+  },
+  "store keeper": {
+    "indoorName": "store keeper cse",
+    "entrance": [30.76738, 76.78584]
+  },
+  "rupali": {
+    "indoorName": "dr rupali syal",
+    "entrance": [30.76738, 76.78584]
+  },
+  "balwinder": {
+    "indoorName": "dr balwinder singh",
+    "entrance": [30.76738, 76.78584]
+  },
+  "jaimala": {
+    "indoorName": "dr jaimala gambhir",
+    "entrance": [30.76738, 76.78584]
+  },
+  "under construction": {
+    "indoorName": "under construction",
+    "entrance": [30.76738, 76.78584]
+  },
+  "trilok": {
+    "indoorName": "dr trilok chand",
+    "entrance": [30.76738, 76.78584]
+  },
+  "amar": {
+    "indoorName": "amar singh",
+    "entrance": [30.76738, 76.78584]
+  },
+  "seminar": {
+    "indoorName": "seminar hall",
+    "entrance": [30.76738, 76.78584]
+  },
+  "computational": {
+    "indoorName": "computational lab",
+    "entrance": [30.76738, 76.78584]
+  },
+  "prabhjeet": {
+    "indoorName": "prabhjeet",
+    "entrance": [30.76738, 76.78584]
+  },
+  "rakesh kumar": {
+    "indoorName": "Rakesh Kumar",
+    "entrance": [30.76738, 76.78584],
+    "aliases": ["rakesh", "rakesh kumar"]
+  },
+
+  "rakesh kumar prof": {
+    "indoorName": "Rakesh Kumar Prof",
+    "entrance": [30.76738, 76.78584],
+    "aliases": ["rakesh prof", "rakesh kumar prof", "prof rakesh"]
+  }
+}
